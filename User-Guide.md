@@ -1,4 +1,4 @@
-# API overview
+# API Overview
 
 The POET API is designed to provide a simple and efficient interface for generating template-based prompts, managing templates and their placeholders. The API follows REST principles and uses JSON for requests and responses, facilitating integration into a wide variety of applications and services.
 
