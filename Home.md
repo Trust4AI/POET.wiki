@@ -5,7 +5,8 @@ Integration options include a Docker image launching a REST API with interactive
 and integration. POET is part of the [Trust4AI](https://trust4ai.github.io/trust4ai/) research project.
 
 # Table of contents
-1. User Guide
+1. [Home](https://github.com/Trust4AI/POET/wiki)
+1. [User Guide]()
     1. API overview
-    2. Example of use
-2. API Endpoints
+    1. Example of use
+1. API Endpoints
