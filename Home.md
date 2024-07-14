@@ -6,7 +6,7 @@ and integration. POET is part of the [Trust4AI](https://trust4ai.github.io/trust
 
 # Table of contents
 1. [Home](https://github.com/Trust4AI/POET/wiki)
-1. [User Guide]()
+1. [User Guide](https://github.com/Trust4AI/POET/wiki/User-Guide)
     1. API overview
     1. Example of use
 1. API Endpoints
