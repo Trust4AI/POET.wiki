@@ -13,7 +13,7 @@ and integration. POET is part of the [Trust4AI](https://trust4ai.github.io/trust
     1. [Example of use](https://github.com/Trust4AI/POET/wiki/User-Guide#examples-of-use)
         1. [Example 1: Generate a list of sentences](https://github.com/Trust4AI/POET/wiki/User-Guide#example-1-generate-a-list-of-sentences)
         1. [Example 2: Download templates](https://github.com/Trust4AI/POET/wiki/User-Guide#example-2-download-templates)
-1. API Endpoints
+1. [API Endpoints](https://github.com/Trust4AI/POET/wiki/API-Enpoints)
     1. [Get All Templates](https://github.com/Trust4AI/POET/wiki/API-Enpoints#get-all-templates)
     1. [Download Templates CSV](https://github.com/Trust4AI/POET/wiki/API-Enpoints#download-templates-csv)
     1. [Get Template by ID](https://github.com/Trust4AI/POET/wiki/API-Enpoints#get-template-by-id)
